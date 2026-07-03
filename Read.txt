@@ -1,0 +1,1 @@
+Save index.html file in notepad with index.html name and open it with browser for website.
